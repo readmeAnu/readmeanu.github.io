@@ -1,0 +1,229 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background: #f7f8fa;
+  color: #172437;
+  line-height: 1.7;
+}
+
+header {
+  background: #101b2b;
+  padding: 20px 8%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  color: white;
+  font-size: 28px;
+}
+
+nav h2 span {
+  color: #c5f06b;
+}
+
+nav div {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c5f06b;
+}
+
+.hero {
+  min-height: 600px;
+  padding: 120px 10%;
+  background: linear-gradient(135deg, #101b2b, #243c59);
+  color: white;
+}
+
+.hero > p:first-child {
+  color: #c5f06b;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 9vw, 90px);
+  line-height: 1.1;
+  margin: 25px 0;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: #c5f06b;
+}
+
+.hero h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #d0d8e2;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #c5f06b;
+  color: #101b2b;
+  padding: 13px 25px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section:not(.hero) {
+  padding: 85px 10%;
+}
+
+section h2 {
+  font-size: 35px;
+  margin-bottom: 25px;
+  color: #172437;
+}
+
+#about p,
+#contact p {
+  max-width: 800px;
+  color: #647184;
+  margin-bottom: 20px;
+}
+
+#about a,
+#contact a {
+  color: #739c30;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#about a:hover,
+#contact a:hover {
+  text-decoration: underline;
+}
+
+#skills {
+  background: #edf1e8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.grid div {
+  background: white;
+  padding: 25px 15px;
+  text-align: center;
+  font-weight: 700;
+  border-radius: 6px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+  transition: 0.3s;
+}
+
+.grid div:hover {
+  transform: translateY(-5px);
+  background: #101b2b;
+  color: white;
+}
+
+.project {
+  padding: 25px;
+  margin-bottom: 20px;
+  background: white;
+  border-left: 4px solid #9bc64b;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.project h3 {
+  margin-bottom: 10px;
+}
+
+.project p {
+  color: #647184;
+}
+
+#contact {
+  background: #edf1e8;
+}
+
+footer {
+  background: #101b2b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+  header {
+    padding: 20px 5%;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 90px 7%;
+  }
+
+  section:not(.hero) {
+    padding: 60px 7%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  section h2 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 420px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 53px;
+  }
+}
